@@ -2,7 +2,7 @@ from fastmcp import FastMCP
 import random
 import json
 
-mcp=FastMCP(name='RemoteServer')
+mcp=FastMCP(name='LocalServer')
 
 @mcp.tool
 def add(a:int,b:int)->int:
